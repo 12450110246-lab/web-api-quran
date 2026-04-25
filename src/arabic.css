@@ -1,0 +1,10 @@
+@font-face {
+  font-family: 'UthmanicHafs';
+  src: url('/fonts/UthmanicHafs.otf'); /* Pastikan file ada di public/fonts/ */
+}
+
+.arabic-text {
+  font-family: 'UthmanicHafs', serif;
+  direction: rtl;
+  font-size: 2rem;
+}
